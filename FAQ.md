@@ -2,6 +2,8 @@ Q: Can you can ban from using the bot?
 
 > A: No, you cannot get banned from using bots, unless you use it with wrong intentions, such as crashing parties.
 
+***
+
 Q: Does the program include a virus?
 
 > A: No, the program doesn't and shouldn't include a virus. Make sure to download it from the official [GitHub Page](https://github.com/i6yw/6yw)
