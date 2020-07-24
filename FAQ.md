@@ -4,7 +4,7 @@ Q: Can you can ban from using the bot?
 
 Q: Does the program include a virus?
 
-> A: No, the program doesn't and shouldn't include a virus. Make sure to download it from the official GitHub page
+> A: No, the program doesn't and shouldn't include a virus. Make sure to download it from the official [GitHub Page](https://github.com/i6yw/6yw)
 
 Q: How can I reach out to a Staff member for assistance?
 
